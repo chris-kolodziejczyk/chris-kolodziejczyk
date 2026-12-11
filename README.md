@@ -24,10 +24,10 @@ engineering for [testerzy.pl](https://testerzy.pl/).
 
 [<img
   alt="LinkedIn" width="40" height="30"
-  src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg"
 />](https://www.linkedin.com/in/krzysztof-ko%C5%82odziejczyk-865b19129/) [<img
   alt="YouTube" width="40" height="30"
-  src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg"
+  src="https://cdn.simpleicons.org/youtube/FF0000"
 />](https://www.youtube.com/channel/UCdCw2JRgZIFaGw6_gyD4dYA)
 
 ## Languages and Tools
@@ -42,7 +42,7 @@ engineering for [testerzy.pl](https://testerzy.pl/).
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg"
 />](https://www.typescriptlang.org/) [<img
   alt="Cypress" width="40" height="40"
-  src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg"
+  src="https://cdn.simpleicons.org/cypress/1B8A64"
 />](https://www.cypress.io) [<img
   alt="JavaScript" width="40" height="40"
   src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
