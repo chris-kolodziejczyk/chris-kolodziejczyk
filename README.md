@@ -46,10 +46,13 @@ engineering for [testerzy.pl](https://testerzy.pl/).
 />](https://www.cypress.io) [<img
   alt="JavaScript" width="40" height="40"
   src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-/>](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [<img
-  alt="Node.js" width="40" height="40"
-  src="https://cdn.simpleicons.org/nodedotjs/3C873A"
-/>](https://nodejs.org) [<img
+/>](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [<picture><source
+  media="(prefers-color-scheme: dark)"
+  srcset="https://nodejs.org/static/logos/nodejsLight.svg"
+/><img
+  alt="Node.js" width="64" height="40"
+  src="https://nodejs.org/static/logos/nodejsDark.svg"
+/></picture>](https://nodejs.org) [<img
   alt="Postman" width="40" height="40"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg"
 />](https://postman.com) [<img
