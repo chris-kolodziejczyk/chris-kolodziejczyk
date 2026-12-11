@@ -48,7 +48,7 @@ engineering for [testerzy.pl](https://testerzy.pl/).
   src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
 />](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [<img
   alt="Node.js" width="40" height="40"
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
+  src="https://cdn.simpleicons.org/nodedotjs/3C873A"
 />](https://nodejs.org) [<img
   alt="Postman" width="40" height="40"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg"
