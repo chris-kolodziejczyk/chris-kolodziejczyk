@@ -1,25 +1,92 @@
-<h1 align="center">Hi 👋, I'm Chris</h1>
-<h3 align="center">A passionate tester specializing in test automation</h3>
+# Hi 👋, I'm Chris
 
-- 🔭 I’m currently working on [Test automation project for a leader in the banking industry. Application is built in Vue.js for business accounting services](Project covered by a confidentiality clause)
+## QA Automation Engineer and Test Architect
 
-- 📫 How to reach me: **Please contact me directly on my e-mail address: wiking1983@gmail.com**
+I design and build test automation frameworks for web UI and REST APIs with
+TypeScript, JavaScript, Playwright, and Cypress. I've worked on banking and
+retail projects. For a core banking system, I built the test framework from
+scratch and moved regression testing into CI/CD so the team could validate
+releases faster.
 
-- 🌱 I’m currently learning **and working on increasing my skills towards automation with the use of JavaScript using the latest standards and catching up on database-related material**
+I use large language models and AI agents to help design and automate tests. I
+also evaluate retrieval-augmented generation (RAG) systems for retrieval
+quality, answers grounded in source material, and accurate citations.
 
-- 💬 Ask me about: **i am happy to discuss topics related to test automation and programming, in particular with the use of ECMAScript**
+I'm an accredited ISTQB® Foundation Level trainer and have delivered over 1,000
+hours of training and workshops. I mentor QA teams, teach through live coding
+and real project examples, and write about test automation and quality
+engineering for [testerzy.pl](https://testerzy.pl/).
 
-- 👨‍💻 All of my projects are available at **https://github.com/chris-kolodziejczyk?tab=repositories**
+- 📫 [Email me](mailto:wiking1983@gmail.com)
+- 👨‍💻 [My public GitHub repositories](https://github.com/chris-kolodziejczyk?tab=repositories)
 
-- 📝 I regularly write articles on **https://testerzy.pl/**
+## Connect with me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/krzysztof-ko%C5%82odziejczyk-865b19129/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="krzysztof kołodziejczyk" height="30" width="40" /></a>
-<a href="https://www.youtube.com/channel/UCdCw2JRgZIFaGw6_gyD4dYA" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg" alt="wiking 1983" height="30" width="40" /></a>
-</p>
+[<img
+  alt="LinkedIn" width="40" height="30"
+  src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg"
+/>](https://www.linkedin.com/in/krzysztof-ko%C5%82odziejczyk-865b19129/) [<img
+  alt="YouTube" width="40" height="30"
+  src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg"
+/>](https://www.youtube.com/channel/UCdCw2JRgZIFaGw6_gyD4dYA)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://nightwatchjs.org/" target="_blank"> <img src="https://avatars.githubusercontent.com/u/12559275?s=200&v=4" alt="nightwatchjs" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://k6.io/" target="_blank"> <img src="https://yt3.googleusercontent.com/9mD5UVq9v0F0JsJYQN-zMB8AfV2Wi4SOdF7B2AAxlfekZWgitfj9ewjXhvWmGYJe3RIff0gXWw=s160-c-k-c0x00ffffff-no-rj" alt="https://yt3.googleusercontent.com/9mD5UVq9v0F0JsJYQN-zMB8AfV2Wi4SOdF7B2AAxlfekZWgitfj9ewjXhvWmGYJe3RIff0gXWw=s160-c-k-c0x00ffffff-no-rj" alt="jenkins" width="40" height="40"/> </p>
+## Languages and Tools
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=chris-kolodziejczyk&show_icons=true&locale=en&layout=compact" alt="chris-kolodziejczyk" /></p>
+<!-- Keep adjacent icon links separated by spaces for a wrapping row. -->
+
+[<img
+  alt="Playwright" width="40" height="40"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg"
+/>](https://playwright.dev/) [<img
+  alt="TypeScript" width="40" height="40"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg"
+/>](https://www.typescriptlang.org/) [<img
+  alt="Cypress" width="40" height="40"
+  src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg"
+/>](https://www.cypress.io) [<img
+  alt="JavaScript" width="40" height="40"
+  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
+/>](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [<img
+  alt="Node.js" width="40" height="40"
+  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
+/>](https://nodejs.org) [<img
+  alt="Postman" width="40" height="40"
+  src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg"
+/>](https://postman.com) [<img
+  alt="Appium" width="40" height="40"
+  src="https://appium.io/docs/en/latest/assets/images/appium-logo.png"
+/>](https://appium.io/) [<img
+  alt="Nightwatch.js" width="40" height="40"
+  src="https://avatars.githubusercontent.com/u/12559275?s=200&amp;v=4"
+/>](https://nightwatchjs.org/) [<img
+  alt="Selenium" width="40" height="40"
+  src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg"
+/>](https://www.selenium.dev) [<img
+  alt="k6" width="40" height="40"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/k6/k6-original.svg"
+/>](https://k6.io/) [<img
+  alt="Git" width="40" height="40"
+  src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
+/>](https://git-scm.com/) [<img
+  alt="GitHub" width="40" height="40"
+  src="https://cdn.simpleicons.org/github/8250DF"
+/>](https://github.com/) [<img
+  alt="Jenkins" width="40" height="40"
+  src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg"
+/>](https://www.jenkins.io) [<img
+  alt="Docker" width="40" height="40"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg"
+/>](https://www.docker.com/)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-stats-extended.vercel.app/api/top-langs?username=chris-kolodziejczyk&amp;locale=en&amp;layout=compact&amp;theme=github_dark"
+  />
+  <img alt="Most used languages in my GitHub repositories"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=chris-kolodziejczyk&amp;locale=en&amp;layout=compact"
+  />
+</picture>
+
+<!-- markdownlint-configure-file
+{ "MD033": { "allowed_elements": ["img", "picture", "source"] } }
+-->
