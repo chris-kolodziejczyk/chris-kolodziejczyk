@@ -24,10 +24,10 @@ engineering for [testerzy.pl](https://testerzy.pl/).
 
 [<img
   alt="LinkedIn" width="40" height="30"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg"
+  src="./assets/linkedin.svg"
 />](https://www.linkedin.com/in/krzysztof-ko%C5%82odziejczyk-865b19129/) [<img
   alt="YouTube" width="40" height="30"
-  src="https://cdn.simpleicons.org/youtube/FF0000"
+  src="./assets/youtube.svg"
 />](https://www.youtube.com/channel/UCdCw2JRgZIFaGw6_gyD4dYA)
 
 ## Languages and Tools
@@ -36,57 +36,57 @@ engineering for [testerzy.pl](https://testerzy.pl/).
 
 [<img
   alt="Playwright" width="40" height="40"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg"
+  src="./assets/playwright.svg"
 />](https://playwright.dev/) [<img
   alt="TypeScript" width="40" height="40"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg"
+  src="./assets/typescript.svg"
 />](https://www.typescriptlang.org/) [<img
   alt="Cypress" width="40" height="40"
-  src="https://cdn.simpleicons.org/cypress/1B8A64"
+  src="./assets/cypress.svg"
 />](https://www.cypress.io) [<img
   alt="JavaScript" width="40" height="40"
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
+  src="./assets/javascript.svg"
 />](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [<picture><source
   media="(prefers-color-scheme: dark)"
-  srcset="https://nodejs.org/static/logos/nodejsLight.svg"
+  srcset="./assets/nodejs-dark-theme.svg"
 /><img
   alt="Node.js" width="64" height="40"
-  src="https://nodejs.org/static/logos/nodejsDark.svg"
+  src="./assets/nodejs-light-theme.svg"
 /></picture>](https://nodejs.org) [<img
   alt="Postman" width="40" height="40"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg"
+  src="./assets/postman.svg"
 />](https://postman.com) [<img
   alt="Appium" width="40" height="40"
-  src="https://appium.io/docs/en/latest/assets/images/appium-logo.png"
+  src="./assets/appium.png"
 />](https://appium.io/) [<img
   alt="Nightwatch.js" width="40" height="40"
-  src="https://avatars.githubusercontent.com/u/12559275?s=200&amp;v=4"
+  src="./assets/nightwatchjs.png"
 />](https://nightwatchjs.org/) [<img
   alt="Selenium" width="40" height="40"
-  src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg"
+  src="./assets/selenium.svg"
 />](https://www.selenium.dev) [<img
   alt="k6" width="40" height="40"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/k6/k6-original.svg"
+  src="./assets/k6.svg"
 />](https://k6.io/) [<img
   alt="Git" width="40" height="40"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg"
+  src="./assets/git.svg"
 />](https://git-scm.com/) [<img
   alt="GitHub" width="40" height="40"
-  src="https://cdn.simpleicons.org/github/8250DF"
+  src="./assets/github.svg"
 />](https://github.com/) [<img
   alt="Jenkins" width="40" height="40"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jenkins/jenkins-original.svg"
+  src="./assets/jenkins.svg"
 />](https://www.jenkins.io) [<img
   alt="Docker" width="40" height="40"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg"
+  src="./assets/docker.svg"
 />](https://www.docker.com/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://github-stats-extended.vercel.app/api/top-langs?username=chris-kolodziejczyk&amp;locale=en&amp;layout=compact&amp;theme=github_dark"
+    srcset="./assets/top-languages-dark-theme.svg"
   />
   <img alt="Most used languages in my GitHub repositories"
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=chris-kolodziejczyk&amp;locale=en&amp;layout=compact"
+    src="./assets/top-languages-light-theme.svg"
   />
 </picture>
 
