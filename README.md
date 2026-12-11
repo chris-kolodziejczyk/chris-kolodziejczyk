@@ -51,7 +51,7 @@ engineering for [testerzy.pl](https://testerzy.pl/).
   src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
 />](https://nodejs.org) [<img
   alt="Postman" width="40" height="40"
-  src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg"
 />](https://postman.com) [<img
   alt="Appium" width="40" height="40"
   src="https://appium.io/docs/en/latest/assets/images/appium-logo.png"
@@ -66,13 +66,13 @@ engineering for [testerzy.pl](https://testerzy.pl/).
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/k6/k6-original.svg"
 />](https://k6.io/) [<img
   alt="Git" width="40" height="40"
-  src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg"
 />](https://git-scm.com/) [<img
   alt="GitHub" width="40" height="40"
   src="https://cdn.simpleicons.org/github/8250DF"
 />](https://github.com/) [<img
   alt="Jenkins" width="40" height="40"
-  src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jenkins/jenkins-original.svg"
 />](https://www.jenkins.io) [<img
   alt="Docker" width="40" height="40"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg"
