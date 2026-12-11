@@ -1,6 +1,7 @@
 # Hi 👋, I'm Chris
 
-## QA Automation Engineer and Test Architect
+<!-- markdownlint-disable-next-line MD013 -->
+## Test Architect & AI Testing Practitioner | Breaking Down AI Testing, Quality & Modern QA in Practice | IT Trainer & Tech Speaker
 
 I design and build test automation frameworks for web UI and REST APIs with
 TypeScript, JavaScript, Playwright, and Cypress. I've worked on banking and
